@@ -1,0 +1,31 @@
+# Copy to .secrets/elevenlabs.yaml (in this skill's folder) and fill in.
+# .secrets/ is git-ignored. Never commit the real file.
+
+api_key: PASTE-YOUR-ELEVENLABS-API-KEY-HERE   # or set ELEVENLABS_API_KEY instead
+
+# eleven_multilingual_v2 honours <break time="..."/> tags (up to 3 s) and
+# handles English and French. eleven_v3 does not reliably honour breaks.
+model: eleven_multilingual_v2
+base_url: https://api.elevenlabs.io/v1
+
+# Format requested from ElevenLabs, and bitrate of the final joined MP3.
+output_format: mp3_44100_128
+bitrate: 128k
+
+# Optional. Leave out to use each voice's own saved settings.
+# voice_settings:
+#   stability: 0.5
+#   similarity_boost: 0.75
+#   style: 0
+#   speed: 1.0
+
+# Voice ids from your ElevenLabs Voice Library, one pair per language.
+# The announcer reads the opening and closing framing; the narrator reads
+# the document itself.
+voices:
+  en:
+    narrator: YOUR-ENGLISH-NARRATOR-VOICE-ID
+    announcer: YOUR-ENGLISH-ANNOUNCER-VOICE-ID
+  fr:
+    narrator: YOUR-FRENCH-NARRATOR-VOICE-ID
+    announcer: YOUR-FRENCH-ANNOUNCER-VOICE-ID

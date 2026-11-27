@@ -1,0 +1,18 @@
+# Pronunciation guide. Applied only to the text sent to ElevenLabs; the
+# script and transcript keep the original spelling.
+# Entries with status: proposed are refused by narrate.py until approved.
+language: en
+entries:
+  - term: HCT
+    say: H C T
+    status: approved
+  - term: SSHRC
+    say: S S H R C
+    status: approved
+    note: Social Sciences and Humanities Research Council; spoken as letters
+  - term: Lévesque
+    say: lay-veck
+    status: approved
+  - term: Gaëtan
+    say: gah-ay-tahn
+    status: approved

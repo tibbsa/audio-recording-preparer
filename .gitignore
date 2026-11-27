@@ -1,0 +1,13 @@
+# Credentials and personal voice choices. Never commit.
+.secrets/
+*.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Test and scratch output
+tests/out/
+*-audio/
+.narration-cache/
